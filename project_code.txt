@@ -1,0 +1,1167 @@
+===== D:\Android\kick_lance_project\expense_app\analysis_options.yaml =====
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+# The following line activates a set of recommended lints for Flutter apps,
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  # The lint rules applied to this project can be customized in the
+  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
+  # included above or to enable additional rules. A list of all available lints
+  # and their documentation is published at https://dart.dev/lints.
+  #
+  # Instead of disabling a lint rule for the entire project in the
+  # section below, it can also be suppressed for a single line of code
+  # or a specific dart file by using the `// ignore: name_of_lint` and
+  # `// ignore_for_file: name_of_lint` syntax on the line or in the file
+  # producing the lint.
+  rules:
+    # avoid_print: false  # Uncomment to disable the `avoid_print` rule
+    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options
+===== D:\Android\kick_lance_project\expense_app\pubspec.yaml =====
+name: expense_app
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  fl_chart: ^0.70.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_slidable: ^4.0.3
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter_launcher_icons:
+  android: "app_icon"
+  ios: true
+  image_path: "assets/spending.png"
+  min_sdk_android: 21
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/
+  #   - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
+===== D:\Android\kick_lance_project\expense_app\.idea\modules.xml =====
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/expense_app.iml" filepath="$PROJECT_DIR$/expense_app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/expense_app_android.iml" filepath="$PROJECT_DIR$/android/expense_app_android.iml" />
+    </modules>
+  </component>
+</project>
+===== D:\Android\kick_lance_project\expense_app\.idea\workspace.xml =====
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="FileEditorManager">
+    <leaf>
+      <file leaf-file-name="main.dart" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/lib/main.dart">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="0">
+              <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="ToolWindowManager">
+    <editor active="true" />
+    <layout>
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+    </layout>
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1">
+    </navigator>
+    <panes>
+      <pane id="ProjectPane">
+        <option name="show-excluded-files" value="false" />
+      </pane>
+    </panes>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="dart.analysis.tool.window.force.activate" value="true" />
+    <property name="show.migrate.to.gradle.popup" value="false" />
+  </component>
+</project>
+===== D:\Android\kick_lance_project\expense_app\.idea\libraries\Dart_SDK.xml =====
+<component name="libraryTable">
+  <library name="Dart SDK">
+    <CLASSES>
+      <root url="file://C:\dart/bin/cache/dart-sdk/lib/async" />
+      <root url="file://C:\dart/bin/cache/dart-sdk/lib/collection" />
+      <root url="file://C:\dart/bin/cache/dart-sdk/lib/convert" />
+      <root url="file://C:\dart/bin/cache/dart-sdk/lib/core" />
+      <root url="file://C:\dart/bin/cache/dart-sdk/lib/developer" />
+      <root url="file://C:\dart/bin/cache/dart-sdk/lib/html" />
+      <root url="file://C:\dart/bin/cache/dart-sdk/lib/io" />
+      <root url="file://C:\dart/bin/cache/dart-sdk/lib/isolate" />
+      <root url="file://C:\dart/bin/cache/dart-sdk/lib/math" />
+      <root url="file://C:\dart/bin/cache/dart-sdk/lib/mirrors" />
+      <root url="file://C:\dart/bin/cache/dart-sdk/lib/typed_data" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
+===== D:\Android\kick_lance_project\expense_app\.idea\libraries\KotlinJavaRuntime.xml =====
+<component name="libraryTable">
+  <library name="KotlinJavaRuntime">
+    <CLASSES>
+      <root url="jar://$KOTLIN_BUNDLED$/lib/kotlin-stdlib.jar!/" />
+      <root url="jar://$KOTLIN_BUNDLED$/lib/kotlin-reflect.jar!/" />
+      <root url="jar://$KOTLIN_BUNDLED$/lib/kotlin-test.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$KOTLIN_BUNDLED$/lib/kotlin-stdlib-sources.jar!/" />
+      <root url="jar://$KOTLIN_BUNDLED$/lib/kotlin-reflect-sources.jar!/" />
+      <root url="jar://$KOTLIN_BUNDLED$/lib/kotlin-test-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
+===== D:\Android\kick_lance_project\expense_app\.idea\runConfigurations\main_dart.xml =====
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="main.dart" type="FlutterRunConfigurationType" factoryName="Flutter">
+    <option name="filePath" value="$PROJECT_DIR$/lib/main.dart" />
+    <method />
+  </configuration>
+</component>
+===== D:\Android\kick_lance_project\expense_app\android\app\src\debug\AndroidManifest.xml =====
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The INTERNET permission is required for development. Specifically,
+         the Flutter tool needs it to communicate with the running application
+         to allow setting breakpoints, to provide hot reload, etc.
+    -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>
+===== D:\Android\kick_lance_project\expense_app\android\app\src\main\AndroidManifest.xml =====
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:label="expense_app"
+        android:name="${applicationName}"
+        android:icon="@mipmap/app_icon">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+    </queries>
+</manifest>
+===== D:\Android\kick_lance_project\expense_app\android\app\src\main\res\drawable\launch_background.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/white" />
+
+    <!-- You can insert your own image assets here -->
+    <!-- <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@mipmap/launch_image" />
+    </item> -->
+</layer-list>
+===== D:\Android\kick_lance_project\expense_app\android\app\src\main\res\drawable-v21\launch_background.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="?android:colorBackground" />
+
+    <!-- You can insert your own image assets here -->
+    <!-- <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@mipmap/launch_image" />
+    </item> -->
+</layer-list>
+===== D:\Android\kick_lance_project\expense_app\android\app\src\main\res\values\styles.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme applied to the Android Window while the process is starting when the OS's Dark Mode setting is off -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <!-- Show a splash screen on the activity. Automatically removed when
+             the Flutter engine draws its first frame -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- Theme applied to the Android Window as soon as the process has started.
+         This theme determines the color of the Android Window while your
+         Flutter UI initializes, as well as behind your Flutter UI while its
+         running.
+
+         This Theme is only used starting with V2 of Flutter's Android embedding. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>
+===== D:\Android\kick_lance_project\expense_app\android\app\src\main\res\values-night\styles.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme applied to the Android Window while the process is starting when the OS's Dark Mode setting is on -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <!-- Show a splash screen on the activity. Automatically removed when
+             the Flutter engine draws its first frame -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- Theme applied to the Android Window as soon as the process has started.
+         This theme determines the color of the Android Window while your
+         Flutter UI initializes, as well as behind your Flutter UI while its
+         running.
+
+         This Theme is only used starting with V2 of Flutter's Android embedding. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>
+===== D:\Android\kick_lance_project\expense_app\android\app\src\profile\AndroidManifest.xml =====
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The INTERNET permission is required for development. Specifically,
+         the Flutter tool needs it to communicate with the running application
+         to allow setting breakpoints, to provide hot reload, etc.
+    -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>
+===== D:\Android\kick_lance_project\expense_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Contents.json =====
+{"images":[{"size":"20x20","idiom":"iphone","filename":"Icon-App-20x20@2x.png","scale":"2x"},{"size":"20x20","idiom":"iphone","filename":"Icon-App-20x20@3x.png","scale":"3x"},{"size":"29x29","idiom":"iphone","filename":"Icon-App-29x29@1x.png","scale":"1x"},{"size":"29x29","idiom":"iphone","filename":"Icon-App-29x29@2x.png","scale":"2x"},{"size":"29x29","idiom":"iphone","filename":"Icon-App-29x29@3x.png","scale":"3x"},{"size":"40x40","idiom":"iphone","filename":"Icon-App-40x40@2x.png","scale":"2x"},{"size":"40x40","idiom":"iphone","filename":"Icon-App-40x40@3x.png","scale":"3x"},{"size":"57x57","idiom":"iphone","filename":"Icon-App-57x57@1x.png","scale":"1x"},{"size":"57x57","idiom":"iphone","filename":"Icon-App-57x57@2x.png","scale":"2x"},{"size":"60x60","idiom":"iphone","filename":"Icon-App-60x60@2x.png","scale":"2x"},{"size":"60x60","idiom":"iphone","filename":"Icon-App-60x60@3x.png","scale":"3x"},{"size":"20x20","idiom":"ipad","filename":"Icon-App-20x20@1x.png","scale":"1x"},{"size":"20x20","idiom":"ipad","filename":"Icon-App-20x20@2x.png","scale":"2x"},{"size":"29x29","idiom":"ipad","filename":"Icon-App-29x29@1x.png","scale":"1x"},{"size":"29x29","idiom":"ipad","filename":"Icon-App-29x29@2x.png","scale":"2x"},{"size":"40x40","idiom":"ipad","filename":"Icon-App-40x40@1x.png","scale":"1x"},{"size":"40x40","idiom":"ipad","filename":"Icon-App-40x40@2x.png","scale":"2x"},{"size":"50x50","idiom":"ipad","filename":"Icon-App-50x50@1x.png","scale":"1x"},{"size":"50x50","idiom":"ipad","filename":"Icon-App-50x50@2x.png","scale":"2x"},{"size":"72x72","idiom":"ipad","filename":"Icon-App-72x72@1x.png","scale":"1x"},{"size":"72x72","idiom":"ipad","filename":"Icon-App-72x72@2x.png","scale":"2x"},{"size":"76x76","idiom":"ipad","filename":"Icon-App-76x76@1x.png","scale":"1x"},{"size":"76x76","idiom":"ipad","filename":"Icon-App-76x76@2x.png","scale":"2x"},{"size":"83.5x83.5","idiom":"ipad","filename":"Icon-App-83.5x83.5@2x.png","scale":"2x"},{"size":"1024x1024","idiom":"ios-marketing","filename":"Icon-App-1024x1024@1x.png","scale":"1x"}],"info":{"version":1,"author":"xcode"}}
+===== D:\Android\kick_lance_project\expense_app\ios\Runner\Assets.xcassets\LaunchImage.imageset\Contents.json =====
+{
+  "images" : [
+    {
+      "idiom" : "universal",
+      "filename" : "LaunchImage.png",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "filename" : "LaunchImage@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "filename" : "LaunchImage@3x.png",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "version" : 1,
+    "author" : "xcode"
+  }
+}
+===== D:\Android\kick_lance_project\expense_app\lib\main.dart =====
+import 'package:expense_app/provider/expense_data.dart';
+import 'package:expense_app/screens/home_screen.dart';
+import 'package:flutter/material.dart';
+import 'package:hive_flutter/adapters.dart';
+import 'package:provider/provider.dart';
+
+void main() async {
+  await Hive.initFlutter();
+  await Hive.openBox("expense_database");
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return ChangeNotifierProvider(
+      create: (context) => ExpenseData(),
+      child: MaterialApp(
+        debugShowCheckedModeBanner: false,
+        title: 'Expense App',
+        home: HomeScreen(),
+      ),
+    );
+  }
+}
+===== D:\Android\kick_lance_project\expense_app\lib\database\hive_database.dart =====
+import 'package:expense_app/models/expense_item.dart';
+import 'package:hive/hive.dart';
+
+class HiveDatabase {
+  final _myBox = Hive.box("expense_database");
+
+  void saveData(List<ExpenseItem> allExpenses) {
+    final List<List<dynamic>> allExpensesFormatted = [];
+    for (var expense in allExpenses) {
+      List<dynamic> expenseFormated = [
+        expense.name,
+        expense.amount,
+        expense.dateTIme,
+      ];
+      allExpensesFormatted.add(expenseFormated);
+    }
+    _myBox.put("ALL_EXPENSES", allExpensesFormatted);
+  }
+
+  List<ExpenseItem> readData() {
+    List savedExpenses = _myBox.get("ALL_EXPENSES") ?? [];
+
+    List<ExpenseItem> allExpenses = [];
+
+    for (var i = 0; i < savedExpenses.length; i++) {
+      final String name = savedExpenses[i][0];
+      final String amount = savedExpenses[i][1];
+      final DateTime date = savedExpenses[i][2];
+      allExpenses.add(ExpenseItem(name: name, amount: amount, dateTIme: date));
+    }
+
+    return allExpenses;
+  }
+}
+===== D:\Android\kick_lance_project\expense_app\lib\models\bar_data.dart =====
+import 'package:expense_app/models/individual_bar.dart';
+
+class BarData {
+  final double sunAmount;
+  final double monAmount;
+  final double tueAmount;
+  final double wedAmount;
+  final double thurAmount;
+  final double friAmount;
+  final double satAmount;
+
+  BarData({
+    required this.friAmount,
+    required this.monAmount,
+    required this.satAmount,
+    required this.sunAmount,
+    required this.thurAmount,
+    required this.tueAmount,
+    required this.wedAmount,
+  });
+
+  List<IndividualBar> barData = [];
+
+  void initializedBarData() {
+    barData = [
+      IndividualBar(x: 0, y: sunAmount),
+      IndividualBar(x: 1, y: monAmount),
+      IndividualBar(x: 2, y: tueAmount),
+      IndividualBar(x: 3, y: wedAmount),
+      IndividualBar(x: 4, y: thurAmount),
+      IndividualBar(x: 5, y: friAmount),
+      IndividualBar(x: 6, y: satAmount),
+    ];
+  }
+}
+===== D:\Android\kick_lance_project\expense_app\lib\models\expense_item.dart =====
+class ExpenseItem {
+  final String name;
+  final String amount;
+  final DateTime dateTIme;
+
+  ExpenseItem({
+    required this.name,
+    required this.amount,
+    required this.dateTIme,
+  });
+}
+===== D:\Android\kick_lance_project\expense_app\lib\models\individual_bar.dart =====
+class IndividualBar {
+  final int x;
+  final double y;
+
+  IndividualBar({required this.x, required this.y});
+}
+===== D:\Android\kick_lance_project\expense_app\lib\provider\expense_data.dart =====
+import 'package:expense_app/provider/dateTime/date_time_helper.dart';
+import 'package:expense_app/database/hive_database.dart';
+import 'package:expense_app/models/expense_item.dart';
+import 'package:flutter/material.dart';
+
+class ExpenseData extends ChangeNotifier {
+
+  final db = HiveDatabase();
+
+  List<ExpenseItem> overallExpensesList = [];
+
+  List<ExpenseItem> getAllExpensesList() => overallExpensesList;
+
+  void prepareData()  {
+    if (db.readData().isNotEmpty) {
+      overallExpensesList = db.readData();
+    }
+  }
+
+  void addNewExpense(ExpenseItem newExpense) {
+    overallExpensesList.add(newExpense);
+    notifyListeners();
+    db.saveData(overallExpensesList);
+  }
+
+  void deleteExpense(ExpenseItem expense) {
+    overallExpensesList.remove(expense);
+    notifyListeners();
+    db.saveData(overallExpensesList);
+  }
+
+  String getDayTime(DateTime dateTime) {
+    switch (dateTime.weekday) {
+      case 1:
+        return 'Mon';
+      case 2:
+        return 'Tue';
+      case 3:
+        return 'Wed';
+      case 4:
+        return 'Thur';
+      case 5:
+        return 'Fri';
+      case 6:
+        return 'Sat';
+      case 7:
+        return 'Sun';
+      default:
+        return '';
+    }
+  }
+
+  DateTime startOfWeekDate() {
+    DateTime? startOfWeek;
+
+    DateTime today = DateTime.now();
+
+    for (var i = 0; i < 7; i++) {
+      if (getDayTime(today.subtract(Duration(days: i))) == 'Sun') {
+        startOfWeek = today.subtract(Duration(days: i));
+      }
+    }
+    return startOfWeek!;
+  }
+
+
+  Map<String, double> calcilateDailyExpenseSummary() {
+    Map<String, double> dailyExpenseSummary = {
+      // date(yyyymmdd) : amountTotalDay
+    };
+
+    for (var expense in overallExpensesList) {
+      final date = convertDateTimeToString(expense.dateTIme);
+      final amount = double.parse(expense.amount);
+      if (dailyExpenseSummary.containsKey(date)) {
+        double currentAmount = dailyExpenseSummary[date]!;
+        currentAmount += amount;
+        dailyExpenseSummary[date] = currentAmount;
+      } else {
+        dailyExpenseSummary.addAll({date: amount});
+      }
+    }
+    return dailyExpenseSummary;
+  }
+}
+===== D:\Android\kick_lance_project\expense_app\lib\provider\dateTime\date_time_helper.dart =====
+String convertDateTimeToString(DateTime dateTime) {
+  String year = dateTime.year.toString();
+  String month = dateTime.month.toString();
+  if (month.length == 1) {
+    month = '0$month';
+  }
+  String day = dateTime.day.toString();
+
+  if (day.length == 1) {
+    day = '0$day';
+  }
+
+  String yyyymmdd = year + month + day;
+
+  return yyyymmdd;
+}
+===== D:\Android\kick_lance_project\expense_app\lib\screens\home_screen.dart =====
+import 'package:expense_app/provider/expense_data.dart';
+import 'package:expense_app/models/expense_item.dart';
+import 'package:expense_app/widgets/expense_summary.dart';
+import 'package:expense_app/widgets/expense_tile.dart';
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+
+class HomeScreen extends StatefulWidget {
+  const HomeScreen({super.key});
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  @override
+  void initState() {
+    Provider.of<ExpenseData>(context, listen: false).prepareData();
+    super.initState();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final TextEditingController newExpenseNameController =
+        TextEditingController();
+    final TextEditingController newExpenseAmountController =
+        TextEditingController();
+    final TextEditingController newExpenseCentsController =
+        TextEditingController();
+
+    final expenseProvider = Provider.of<ExpenseData>(context, listen: false);
+
+    void save() {
+      final newExpense = ExpenseItem(
+        name: newExpenseNameController.text,
+        amount:
+            "${newExpenseAmountController.text}.${newExpenseCentsController.text}",
+        dateTIme: DateTime.now(),
+      );
+      expenseProvider.addNewExpense(newExpense);
+      Navigator.pop(context);
+      newExpenseNameController.clear();
+      newExpenseAmountController.clear();
+      newExpenseCentsController.clear();
+    }
+
+    return Scaffold(
+      backgroundColor: Colors.grey[200],
+      floatingActionButton: FloatingActionButton(
+        backgroundColor: Colors.black,
+        foregroundColor: Colors.white,
+        onPressed: () {
+          showDialog(
+            context: context,
+            builder: (context) {
+              return AlertDialog(
+                contentPadding: EdgeInsets.all(12),
+                title: Text("Add New Expense"),
+                content: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    TextField(
+                      controller: newExpenseNameController,
+                      keyboardType: TextInputType.name,
+                      decoration: InputDecoration(hintText: "Expense Name"),
+                    ),
+                    Row(
+                      spacing: 8,
+                      children: [
+                        Expanded(
+                          child: TextField(
+                            controller: newExpenseAmountController,
+                            keyboardType: TextInputType.number,
+                            decoration: InputDecoration(hintText: "Dollars"),
+                          ),
+                        ),
+                        Expanded(
+                          child: TextField(
+                            controller: newExpenseCentsController,
+                            keyboardType: TextInputType.number,
+                            decoration: InputDecoration(hintText: "Cents"),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+                actions: [
+                  TextButton(
+                    onPressed: () => Navigator.pop(context),
+                    child: Text("Cancel"),
+                  ),
+                  TextButton(onPressed: () => save(), child: Text("Save")),
+                ],
+              );
+            },
+          );
+        },
+        child: Icon(Icons.add),
+      ),
+      body: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.all(8.0),
+          child: Consumer<ExpenseData>(
+            builder: (context, providerExpense, child) {
+              return ListView(
+                shrinkWrap: true,
+                physics: NeverScrollableScrollPhysics(),
+                children: [
+                  SizedBox(height: 24),
+                  ExpenseSummary(
+                    startOfWeek: providerExpense.startOfWeekDate(),
+                  ),
+                  SizedBox(height: 24),
+                  ListView.builder(
+                    shrinkWrap: true,
+                    physics: NeverScrollableScrollPhysics(),
+                    itemCount: providerExpense.getAllExpensesList().length,
+                    itemBuilder: (context, index) {
+                      return ExpenseTile(
+                        name: providerExpense.overallExpensesList[index].name,
+                        amount: providerExpense
+                            .getAllExpensesList()[index]
+                            .amount,
+                        time: providerExpense
+                            .getAllExpensesList()[index]
+                            .dateTIme,
+                        onDelete: (p1) {
+                          providerExpense.deleteExpense(
+                            providerExpense.getAllExpensesList()[index],
+                          );
+                        },
+                      );
+                    },
+                  ),
+                ],
+              );
+            },
+          ),
+        ),
+      ),
+    );
+  }
+}
+===== D:\Android\kick_lance_project\expense_app\lib\widgets\expense_summary.dart =====
+import 'package:expense_app/widgets/Bar%20Graph/my_bar_graph.dart';
+import 'package:expense_app/provider/dateTime/date_time_helper.dart';
+import 'package:expense_app/provider/expense_data.dart';
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+
+class ExpenseSummary extends StatelessWidget {
+  final DateTime startOfWeek;
+  const ExpenseSummary({super.key, required this.startOfWeek});
+
+  @override
+  Widget build(BuildContext context) {
+    
+    final sunday = convertDateTimeToString(
+      startOfWeek.add(const Duration(days: 0)),
+    );
+    final monday = convertDateTimeToString(
+      startOfWeek.add(const Duration(days: 1)),
+    );
+    final tuesday = convertDateTimeToString(
+      startOfWeek.add(const Duration(days: 2)),
+    );
+    final wednesday = convertDateTimeToString(
+      startOfWeek.add(const Duration(days: 3)),
+    );
+    final thursday = convertDateTimeToString(
+      startOfWeek.add(const Duration(days: 4)),
+    );
+    final friday = convertDateTimeToString(
+      startOfWeek.add(const Duration(days: 5)),
+    );
+    final saturday = convertDateTimeToString(
+      startOfWeek.add(const Duration(days: 6)),
+    );
+
+    double calculateMax(
+      ExpenseData value,
+      String sunday,
+      String monday,
+      String tuesday,
+      String wednesday,
+      String thursday,
+      String friday,
+      String saturday,
+    ) {
+      double? max = 100;
+
+      List<double> values = [
+        value.calcilateDailyExpenseSummary()[sunday] ?? 0,
+        value.calcilateDailyExpenseSummary()[monday] ?? 0,
+        value.calcilateDailyExpenseSummary()[thursday] ?? 0,
+        value.calcilateDailyExpenseSummary()[wednesday] ?? 0,
+        value.calcilateDailyExpenseSummary()[tuesday] ?? 0,
+        value.calcilateDailyExpenseSummary()[friday] ?? 0,
+        value.calcilateDailyExpenseSummary()[saturday] ?? 0,
+      ];
+      values.sort();
+      max = values.last * 1.1;
+      return max == 0 ? 100 : max;
+    }
+
+    double calculateTotalWeek(
+      ExpenseData value,
+      String sunday,
+      String monday,
+      String tuesday,
+      String wednesday,
+      String thursday,
+      String friday,
+      String saturday,
+    ) {
+      List<double> values = [
+        value.calcilateDailyExpenseSummary()[sunday] ?? 0,
+        value.calcilateDailyExpenseSummary()[monday] ?? 0,
+        value.calcilateDailyExpenseSummary()[thursday] ?? 0,
+        value.calcilateDailyExpenseSummary()[wednesday] ?? 0,
+        value.calcilateDailyExpenseSummary()[tuesday] ?? 0,
+        value.calcilateDailyExpenseSummary()[friday] ?? 0,
+        value.calcilateDailyExpenseSummary()[saturday] ?? 0,
+      ];
+      double total = 0;
+      for (var i = 0; i < values.length; i++) {
+        total += values[i];
+      }
+
+      return total;
+    }
+
+    return Consumer<ExpenseData>(
+      builder: (_, expenseData, _) {
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          spacing: 12,
+          children: [
+            Text(
+              "Total Week: \$${calculateTotalWeek(expenseData, sunday, monday, tuesday, wednesday, thursday, friday, saturday)}",
+              style: TextStyle(fontWeight: FontWeight.bold),
+            ),
+            SizedBox(
+              height: 200,
+              child: MyBarGraph(
+                maxY: calculateMax(
+                  expenseData,
+                  sunday,
+                  monday,
+                  tuesday,
+                  wednesday,
+                  thursday,
+                  friday,
+                  saturday,
+                ),
+                sunAmount:
+                    expenseData.calcilateDailyExpenseSummary()[sunday] ?? 0,
+                thurAmount:
+                    expenseData.calcilateDailyExpenseSummary()[thursday] ?? 0,
+                tueAmount:
+                    expenseData.calcilateDailyExpenseSummary()[tuesday] ?? 0,
+                wedAmount:
+                    expenseData.calcilateDailyExpenseSummary()[wednesday] ?? 0,
+                friAmount:
+                    expenseData.calcilateDailyExpenseSummary()[friday] ?? 0,
+                monAmount:
+                    expenseData.calcilateDailyExpenseSummary()[monday] ?? 0,
+                satAmount:
+                    expenseData.calcilateDailyExpenseSummary()[saturday] ?? 0,
+              ),
+            ),
+          ],
+        );
+      },
+    );
+  }
+}
+===== D:\Android\kick_lance_project\expense_app\lib\widgets\expense_tile.dart =====
+import 'package:flutter/material.dart';
+import 'package:flutter_slidable/flutter_slidable.dart';
+
+class ExpenseTile extends StatelessWidget {
+  final String name;
+  final String amount;
+  final DateTime time;
+  final void Function(BuildContext) onDelete;
+
+  const ExpenseTile({
+    super.key,
+    required this.name,
+    required this.amount,
+    required this.time,
+    required this.onDelete,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Slidable(
+      endActionPane: ActionPane(
+        motion: StretchMotion(),
+        children: [
+          SlidableAction(
+            onPressed: onDelete,
+            icon: Icons.delete,
+            backgroundColor: Colors.red,
+          ),
+        ],
+      ),
+      child: ListTile(
+        title: Text(name),
+        trailing: Text("\$$amount"),
+        subtitle: Text("${time.day}/${time.month}/${time.year}"),
+      ),
+    );
+  }
+}
+===== D:\Android\kick_lance_project\expense_app\lib\widgets\Bar Graph\my_bar_graph.dart =====
+import 'package:expense_app/models/bar_data.dart';
+import 'package:expense_app/provider/expense_data.dart';
+import 'package:fl_chart/fl_chart.dart';
+import 'package:flutter/material.dart';
+
+class MyBarGraph extends StatelessWidget {
+  final double maxY;
+  final double sunAmount;
+  final double monAmount;
+  final double tueAmount;
+  final double wedAmount;
+  final double thurAmount;
+  final double friAmount;
+  final double satAmount;
+  const MyBarGraph({
+    super.key,
+    required this.maxY,
+    required this.friAmount,
+    required this.monAmount,
+    required this.satAmount,
+    required this.sunAmount,
+    required this.thurAmount,
+    required this.tueAmount,
+    required this.wedAmount,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    BarData myBarData = BarData(
+      friAmount: friAmount,
+      monAmount: monAmount,
+      satAmount: satAmount,
+      sunAmount: sunAmount,
+      thurAmount: thurAmount,
+      tueAmount: tueAmount,
+      wedAmount: wedAmount,
+    );
+
+    myBarData.initializedBarData();
+    return BarChart(
+      BarChartData(
+        maxY: maxY,
+        minY: 0,
+        gridData: FlGridData(show: false),
+        borderData: FlBorderData(show: false),
+        titlesData: FlTitlesData(
+          show: true,
+          topTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
+          leftTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
+          rightTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
+          bottomTitles: AxisTitles(
+            sideTitles: SideTitles(
+              showTitles: true,
+              getTitlesWidget: getBottomTitle,
+            ),
+          ),
+        ),
+        barGroups: myBarData.barData
+            .map(
+              (data) => BarChartGroupData(
+                x: data.x,
+                barRods: [
+                  BarChartRodData(
+                    toY: data.y,
+                    color: Colors.black,
+                    width: 25,
+                    borderRadius: BorderRadius.circular(4),
+                    backDrawRodData: BackgroundBarChartRodData(
+                      show: true,
+                      fromY: 0,
+                      toY: maxY,
+                      color: Colors.grey[300],
+                    ),
+                  ),
+                ],
+              ),
+            )
+            .toList(),
+      ),
+    );
+  }
+}
+
+Widget getBottomTitle(double value, TitleMeta meta) {
+  const style = TextStyle(
+    color: Colors.grey,
+    fontWeight: FontWeight.bold,
+    fontSize: 14,
+  );
+  Widget text;
+  switch (value.toInt()) {
+    case 0:
+      text = const Text("S", style: style);
+      break;
+    case 1:
+      text = const Text("M", style: style);
+      break;
+    case 2:
+      text = const Text("T", style: style);
+      break;
+    case 3:
+      text = const Text("W", style: style);
+      break;
+    case 4:
+      text = const Text("T", style: style);
+      break;
+    case 5:
+      text = const Text("F", style: style);
+      break;
+    case 6:
+      text = const Text("S", style: style);
+      break;
+    default:
+      text = const Text("", style: style);
+      break;
+  }
+  return SideTitleWidget(meta: meta, child: text);
+}
+===== D:\Android\kick_lance_project\expense_app\macos\Runner\Assets.xcassets\AppIcon.appiconset\Contents.json =====
+{
+  "images" : [
+    {
+      "size" : "16x16",
+      "idiom" : "mac",
+      "filename" : "app_icon_16.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "16x16",
+      "idiom" : "mac",
+      "filename" : "app_icon_32.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "32x32",
+      "idiom" : "mac",
+      "filename" : "app_icon_32.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "32x32",
+      "idiom" : "mac",
+      "filename" : "app_icon_64.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "128x128",
+      "idiom" : "mac",
+      "filename" : "app_icon_128.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "128x128",
+      "idiom" : "mac",
+      "filename" : "app_icon_256.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "256x256",
+      "idiom" : "mac",
+      "filename" : "app_icon_256.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "256x256",
+      "idiom" : "mac",
+      "filename" : "app_icon_512.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "512x512",
+      "idiom" : "mac",
+      "filename" : "app_icon_512.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "512x512",
+      "idiom" : "mac",
+      "filename" : "app_icon_1024.png",
+      "scale" : "2x"
+    }
+  ],
+  "info" : {
+    "version" : 1,
+    "author" : "xcode"
+  }
+}
+===== D:\Android\kick_lance_project\expense_app\test\widget_test.dart =====
+// This is a basic Flutter widget test.
+//
+// To perform an interaction with a widget in your test, use the WidgetTester
+// utility in the flutter_test package. For example, you can send tap and scroll
+// gestures. You can also use WidgetTester to find child widgets in the widget
+// tree, read text, and verify that the values of widget properties are correct.
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:expense_app/main.dart';
+
+void main() {
+  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
+    // Build our app and trigger a frame.
+    await tester.pumpWidget(const MyApp());
+
+    // Verify that our counter starts at 0.
+    expect(find.text('0'), findsOneWidget);
+    expect(find.text('1'), findsNothing);
+
+    // Tap the '+' icon and trigger a frame.
+    await tester.tap(find.byIcon(Icons.add));
+    await tester.pump();
+
+    // Verify that our counter has incremented.
+    expect(find.text('0'), findsNothing);
+    expect(find.text('1'), findsOneWidget);
+  });
+}
+===== D:\Android\kick_lance_project\expense_app\web\manifest.json =====
+{
+    "name": "expense_app",
+    "short_name": "expense_app",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "A new Flutter project.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
